@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Travel Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>🌍 AI Travel Planner</h1>
+    <p class="subtitle">Your smart trip assistant ✨</p>
+
+    <label>Destination</label>
+    <input id="destination" placeholder="e.g. Goa" />
+
+    <label>Number of Days</label>
+    <input id="days" type="number" placeholder="e.g. 3" />
+
+    <label>Budget (₹)</label>
+    <input id="budget" type="number" placeholder="e.g. 5000" />
+
+    <label>Trip Type</label>
+    <select id="tripType">
+      <option>Solo</option>
+      <option>Couple</option>
+      <option>Family</option>
+      <option>Friends</option>
+    </select>
+
+    <button id="generateBtn" onclick="generatePlan()">Generate Plan</button>
+
+    <hr>
+
+    <h2>✨ Your Travel Plan</h2>
+
+    <div id="summary"></div>
+    <div id="map"></div>
+
+    <!-- Empty state -->
+    <div id="output">
+      <div class="card empty">
+        Enter your trip details above to generate a personalized itinerary ✨
+      </div>
+    </div>
+
+    <div class="actions">
+      <button onclick="copyPlan()">📋 Copy Plan</button>
+      <button onclick="savePlan()">💾 Save Plan</button>
+    </div>
+
+    <p class="footer">Built with AI ✨</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
